@@ -2,8 +2,7 @@
 
 A fast, full-stack URL shortener built with the MERN stack that transforms long, messy URLs into clean, shareable short links with real-time click tracking.
 
-🔗 **Live Demo:** [https://snip-bdf8f3mna-devansh-2e83.vercel.app/](https://snip-bdf8f3mna-devansh-2e83.vercel.app/)  
-⚙️ **Backend API:** `https://snip-url-i6c1.onrender.com`
+🔗 **Live Demo:** https://snip-bdf8f3mna-devansh-2e83.vercel.app/
 
 ## ✨ Features
 
